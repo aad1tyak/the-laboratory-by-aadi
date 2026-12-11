@@ -26,8 +26,9 @@ async function sameSecret(provided: string, expected: string) {
 }
 
 export async function onRequestPost({ request, env }: PagesContext) {
-  if (!env.EDITOR_TOKEN || !env.SUPABASE_URL || !env.SUPABASE_SERVICE_ROLE_KEY) {
-    return json({ error: 'Publisher is not configured yet.' }, 503)
+  const missing = (['EDITOR_TOKEN', 'SUPABASE_URL', 'SUPABASE_SERVICE_ROLE_KEY'] as const).filter((name) => !env[name]?.trim())
+  if (missing.length) {
+    return json({ error: `Publisher is not configured yet. Missing: ${missing.join(', ')}.` }, 503)
   }
 
   const authorization = request.headers.get('authorization') ?? ''
