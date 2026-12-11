@@ -11,6 +11,8 @@ export type Essay = {
   reading_minutes: number | null
   tags: string[]
   featured: boolean
+  image_url?: string | null
+  image_alt?: string | null
 }
 
 const url = import.meta.env.VITE_SUPABASE_URL
@@ -22,7 +24,7 @@ export async function fetchEssays(): Promise<Essay[]> {
   if (!supabase) return []
   const { data, error } = await supabase
     .from('essays')
-    .select('id,slug,title,subtitle,excerpt,body,published_at,reading_minutes,tags,featured')
+    .select('id,slug,title,subtitle,excerpt,body,published_at,reading_minutes,tags,featured,image_url,image_alt')
     .eq('status', 'published')
     .lte('published_at', new Date().toISOString())
     .order('published_at', { ascending: false })

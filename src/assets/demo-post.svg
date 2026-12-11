@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">Sample hills and snail</title>
+  <desc id="desc">A small snail beneath layered hills and a pale sun, drawn as a sample illustration.</desc>
+  <rect width="1200" height="760" fill="#eee9dd"/>
+  <circle cx="876" cy="184" r="91" fill="#d6c9a9"/>
+  <path d="M0 430C176 329 309 340 463 435s247 95 392-16 247-139 345-92v433H0Z" fill="#c5cdb8"/>
+  <path d="M0 533c186-84 347-97 507-22s250 79 364 4 218-93 329-60v305H0Z" fill="#8b9a7e"/>
+  <path d="M0 628c221-74 395-45 563 8s392 13 637-50v174H0Z" fill="#64745f"/>
+  <g fill="none" stroke="#333a30" stroke-linecap="round" stroke-linejoin="round" stroke-width="9">
+    <path d="M468 581c48-20 91-16 127 4 21 12 37 28 58 30 23 1 47-7 69-3 15 3 25 13 25 26 0 17-22 28-51 28H476c-29 0-47-11-47-27 0-11 12-21 39-26Z" fill="#d6ad79"/>
+    <path d="M513 577c-6-31 5-59 33-70 28-11 59 5 64 35 5 27-11 47-35 55" fill="#c28d59"/>
+    <path d="M544 565c-3-16 6-29 18-31 12-2 22 8 20 20-1 11-10 18-23 19"/>
+    <path d="M670 612c10-24 24-39 37-48m-37 48c-2-27 2-45 10-58"/>
+    <circle cx="707" cy="561" r="5" fill="#333a30"/><circle cx="680" cy="552" r="5" fill="#333a30"/>
+    <path d="M529 669v12m66-11v11m72-12v12m63-13v12"/>
+  </g>
+  <path d="M159 219c102-48 207-48 309 0" fill="none" stroke="#f9f6ef" stroke-width="3" opacity=".75"/>
+  <path d="M108 251c127-58 265-58 393 0" fill="none" stroke="#f9f6ef" stroke-width="2" opacity=".5"/>
+</svg>
